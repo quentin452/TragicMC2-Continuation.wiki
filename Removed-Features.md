@@ -1,0 +1,1 @@
+Removed EnderMan Amulet , fix [#6](https://github.com/quentin452/TragicMC2-Continuation/issues/6)
