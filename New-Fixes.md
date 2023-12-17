@@ -3,3 +3,5 @@
 -Fix insane cascading worldgens caused by Flower Generator
 
 -Fix some issues
+
+-Fix [#7](https://github.com/quentin452/TragicMC2-Continuation/issues/7)
