@@ -5,3 +5,5 @@
 -Fix some issues
 
 -Fix [#7](https://github.com/quentin452/TragicMC2-Continuation/issues/7)
+
+-Fix 'Server thread' was accessed from thread 'Client thread' when archaicfix is installed with phosphor enabled
